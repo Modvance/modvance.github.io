@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+  <defs>
+    <linearGradient id="ground" x2=".75" y2="1">
+      <stop stop-color="#ffe5a7"/><stop offset="1" stop-color="#f2a24c"/>
+    </linearGradient>
+    <linearGradient id="road" x2="1" y2=".4">
+      <stop stop-color="#182c45"/><stop offset=".46" stop-color="#384c5b"/><stop offset="1" stop-color="#192a47"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".6" y2=".9">
+      <stop stop-color="#16283d"/><stop offset=".6" stop-color="#526e86"/><stop offset="1" stop-color="#142642"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="1" y2="0">
+      <stop stop-color="#c0491c"/><stop offset=".12" stop-color="#ff8b3a"/>
+      <stop offset=".45" stop-color="#ffa642"/><stop offset=".83" stop-color="#f46c26"/><stop offset="1" stop-color="#a43419"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <path d="M0 26V0H26" stroke="#fff4cd" stroke-width="1.6" fill="none" opacity=".6"/>
+    </pattern>
+    <path id="lane" d="M68 413C84 236 193 161 348 162S574 89 622 -94" fill="none"/>
+    <g id="cone">
+      <rect x="-11" y="-11" width="22" height="22" rx="4" fill="#0e1726" opacity=".45" transform="translate(3 5)"/>
+      <rect x="-11" y="-11" width="22" height="22" rx="4" fill="#ff6f29" stroke="#af3c12"/>
+      <circle r="9" fill="#ba430e"/><circle r="8" cx="-1" cy="-1" fill="#fff6d8"/><circle r="5" cx="-2" cy="-2" fill="#fa6321"/>
+    </g>
+    <g id="tree">
+      <ellipse cx="12" cy="18" rx="31" ry="28" fill="#a36029" opacity=".36"/>
+      <circle r="30" fill="#53664b"/>
+      <circle r="24" cx="-7" cy="-7" fill="#758e62"/>
+      <circle r="18" cx="11" cy="3" fill="#69815b"/>
+      <circle r="15" cx="-12" cy="-14" fill="#99ae75"/>
+    </g>
+    <filter id="noise">
+      <feTurbulence baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+  </defs>
+  <rect width="640" height="320" fill="url(#ground)"/>
+  <rect width="640" height="320" fill="url(#grid)"/>
+  <use href="#lane" stroke="#c0854c" stroke-width="232"/>
+  <use href="#lane" stroke="#fff0c9" stroke-width="226"/>
+  <use href="#lane" stroke="#d9b27d" stroke-width="206"/>
+  <use href="#lane" stroke="url(#road)" stroke-width="200"/>
+  <use href="#lane" stroke="#eee9d5" stroke-width="173"/>
+  <use href="#lane" stroke="url(#road)" stroke-width="164"/>
+  <use href="#lane" stroke="#fff6da" stroke-width="4" stroke-dasharray="23 20"/>
+  <g transform="translate(450 148) rotate(-16)" fill="#fffbea">
+    <path d="M-34-83v166" stroke="#fffbea" stroke-width="5"/>
+    <path d="M0-76V82" fill="none" stroke="#fffbea" stroke-dasharray="10 7" stroke-width="41"/>
+  </g>
+  <use href="#tree" transform="translate(60 60) scale(1.17)"/>
+  <use href="#tree" transform="translate(121 22) scale(.82)"/>
+  <use href="#tree" transform="translate(625 278) scale(1.7)"/>
+  <use href="#tree" transform="translate(549 306) scale(.95)"/>
+  <g transform="translate(280 210) rotate(84)">
+    <path d="M-5 -54L-76 -175H70L5 -54Z" fill="#66ebff" opacity=".23"/>
+    <path d="M-5 -54L-76 -175M70 -175L5 -54" stroke="#6feaff" opacity=".82" stroke-width="1.6" stroke-dasharray="6 6"/>
+    <rect x="-24" y="-66" width="67" height="135" rx="20" fill="#071225" opacity=".5"/>
+    <rect x="-33" y="-67" width="66" height="132" rx="19" fill="url(#paint)" stroke="#813117" stroke-width="1.5"/>
+    <path d="M-27-57l13-6M27-57l-13-6" stroke="#fff8ca" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-27 55l14 4m40-4l-14 4" stroke="#c41f1d" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-26-30Q0-41 26-30L21-7H-21Z M-21 28H21L26 46Q0 52-26 46Z" fill="url(#glass)" stroke="#1a2534" stroke-width="2"/>
+    <path d="M-29-20l7 18v28l-7 12zM29-20l-7 18v28l7 12z" fill="#192735"/>
+    <rect x="-19" y="-4" width="38" height="31" rx="6" fill="#ffad47"/>
+    <path d="M-33-13h-5m71 0h5" stroke="#ff812f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(13 250 110)">
+    <use href="#cone" x="187" y="145"/><use href="#cone" x="220" y="125"/><use href="#cone" x="255" y="110"/>
+    <use href="#cone" x="291" y="95"/><use href="#cone" x="327" y="87"/>
+  </g>
+  <path d="M342 205Q460 209 535 133" stroke="#80f4f1" stroke-width="3.2" stroke-dasharray="6 6" fill="none"/>
+  <path d="M517 135l21-6-4 21-5-11z" fill="#80f4f1"/>
+  <rect width="640" height="320" filter="url(#noise)" opacity=".095" style="mix-blend-mode:soft-light"/>
+  <path d="M28 37v-10h10m564 0h10v10M28 283v10h10m564 0h10v-10" stroke="#fff" opacity=".8" stroke-width="1.6" fill="none"/>
+</svg>
